@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Tarski's Exponential Functi
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/tarski-s-exponential-function-problem/#step-pm-116-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/tarski-s-exponential-function-problem/pm-116-formalize|Formalize Tarski's Exponential Function Problem in Lean 4]]
+
+### Unlocks
+
+- [[programs/tarski-s-exponential-function-problem/frt_be32cfc8af13|Push the frontier: Tarski's Exponential Function Problem]]
 
 <!-- agihome:end -->
 

@@ -27,6 +27,8 @@ Determine whether the first-order theory of the real exponential field (R; 0, 1,
 
 - [[programs/tarski-s-exponential-function-problem/pm-116-formalize|Formalize Tarski's Exponential Function Problem in Lean 4]] `verified` · w20
 - [[programs/tarski-s-exponential-function-problem/pm-116-frontier|Map barriers, subcases & attack frontier for Tarski's Exponential Function Problem]] `verified` · w30
+- [[programs/tarski-s-exponential-function-problem/frt_be32cfc8af13|Push the frontier: Tarski's Exponential Function Problem]] `verified` · w60
+- [[programs/tarski-s-exponential-function-problem/task_35fff384d2c1d553|Establish a sharp finite zero bound for real exponential polynomials with polynomial coefficients]] `verified` · w10
 
 <!-- agihome:end -->
 

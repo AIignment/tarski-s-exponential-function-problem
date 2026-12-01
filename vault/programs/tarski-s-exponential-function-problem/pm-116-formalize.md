@@ -6,7 +6,7 @@ title: "Formalize Tarski's Exponential Function Problem in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/tarski-s-exponential-function-problem/#step-pm-116-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Tarski'
 ### Unlocks
 
 - [[programs/tarski-s-exponential-function-problem/pm-116-frontier|Map barriers, subcases & attack frontier for Tarski's Exponential Function Problem]]
+- [[programs/tarski-s-exponential-function-problem/frt_be32cfc8af13|Push the frontier: Tarski's Exponential Function Problem]]
 
 <!-- agihome:end -->
 
